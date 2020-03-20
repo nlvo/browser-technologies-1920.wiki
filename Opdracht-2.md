@@ -1,5 +1,5 @@
 # Shirt Designer
-Shirt Designer is een site waarmee je zelf een nerdy t-shirt kan ontwerpen. Je kunt de t-shirt opslaan, en de volgende keer dat je de site bezoekt weer verder kunt aan de hand van een code. Je kunt er ook voor kiezen om de url te bookmarken.
+[Shirt Designer](https://shirt-designer.herokuapp.com/) is een site waarmee je zelf een nerdy t-shirt kan ontwerpen. Je kunt de t-shirt opslaan, en de volgende keer dat je de site bezoekt weer verder kunt aan de hand van een code. Je kunt er ook voor kiezen om de url te bookmarken.
 
 ## use case
 Ik wil mijn eigen t-shirt-met-nerdy-tekst kunnen ontwerpen, printen, opslaan, en een volgende keer dat ik de site bezoek kunnen gebruiken.
