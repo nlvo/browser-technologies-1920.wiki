@@ -6,7 +6,7 @@ Ik wil mijn eigen t-shirt-met-nerdy-tekst kunnen ontwerpen, printen, opslaan, en
 
 ## Feedback
 1. In hoeverre is mijn HTML semantisch, soms kan het namelijk zijn dat ik iets voor het gemak doe. En vergeet ik het semantische aspect.
-2.  
+2. Tips voor goede resources over semantisch HTML. Vaak gaan meeste niet verder dan simpel section > article. Maar wat gebeurt er als ik een wat grotere website heb waar meer wordt genest.
 
 ## features
 Gebruikers kunnen hun ontwerp
